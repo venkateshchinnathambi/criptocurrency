@@ -1,0 +1,6 @@
+:schedule:
+  stock_price_job:
+    cron: "*/1 * * * *"
+    class: "StockPriceJob"
+    args:
+      - "bitcoin"

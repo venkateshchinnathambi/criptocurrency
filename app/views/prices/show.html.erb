@@ -1,0 +1,3 @@
+<h1> Prices</h1>
+<p> Bitcoin (BTC) Price: <%= @price.present? ? number_to_currency(@price.price) : "Loading..." %> </p>
+<%= button_to "Refresh Price", prices_path, method: :post %>
