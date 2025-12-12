@@ -64,7 +64,7 @@ group :test do
   gem 'webmock'
 end
 
-gem "sidekiq", "~> 8.0"
+gem "sidekiq", "~> 8.1"
 
 gem "byebug", "~> 12.0"
 
